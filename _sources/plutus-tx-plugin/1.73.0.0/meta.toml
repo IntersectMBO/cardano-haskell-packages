@@ -1,0 +1,3 @@
+timestamp = 2026-12-01T11:38:12Z
+github = { repo = "IntersectMBO/plutus", rev = "889179340895f53f3fbf00502d220fedfbb5b737" }
+subdir = 'plutus-tx-plugin'
