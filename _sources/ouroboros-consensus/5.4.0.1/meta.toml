@@ -1,2 +1,6 @@
 timestamp = 2026-11-16T10:40:34Z
 github = { repo = "IntersectMBO/ouroboros-consensus", rev = "4e7de3192fbd8aadf0b247f404aaafd611874a21" }
+
+[[revisions]]
+number = 1
+timestamp = 2026-12-03T14:22:43Z
