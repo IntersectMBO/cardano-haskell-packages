@@ -1,0 +1,3 @@
+timestamp = 2026-12-03T13:32:30Z
+github = { repo = "intersectmbo/ouroboros-network", rev = "f4bf3dd066553e48695800a4df0c5b0870060400" }
+subdir = 'network-mux'
