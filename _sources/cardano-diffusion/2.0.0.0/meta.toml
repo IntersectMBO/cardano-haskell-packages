@@ -1,0 +1,3 @@
+timestamp = 2026-12-11T21:41:42Z
+github = { repo = "intersectmbo/ouroboros-network", rev = "e1d9cb90f7fbc6bdf9043dc4e9bcb6d1d00d496d" }
+subdir = 'cardano-diffusion'
