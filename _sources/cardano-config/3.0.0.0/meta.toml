@@ -1,2 +1,6 @@
 timestamp = 2026-12-15T10:20:51Z
 github = { repo = "IntersectMBO/cardano-config", rev = "53a1c2460db2f4fe9f3c75309e48f2bc7be0369f" }
+
+[[revisions]]
+number = 1
+timestamp = 2026-12-16T11:47:54Z
