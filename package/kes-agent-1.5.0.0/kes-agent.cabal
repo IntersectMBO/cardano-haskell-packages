@@ -166,7 +166,7 @@ library crypto
     aeson ^>=2.2.5 || ^>=2.3.3,
     bytestring ^>=0.11 || ^>=0.12,
     cardano-binary ^>=1.9.1,
-    cardano-crypto-class:cardano-crypto-class ^>=2.6,
+    cardano-crypto-class:cardano-crypto-class >=2.6 && <2.8,
     contra-tracer ^>=0.2.1,
     deepseq ^>=1.4 || ^>=1.5,
     io-classes ^>=1.8 || ^>=1.11,
