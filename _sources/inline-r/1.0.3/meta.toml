@@ -1,0 +1,3 @@
+timestamp = 2026-12-17T00:41:30Z
+github = { repo = "tweag/HaskellR", rev = "60c7e03c66a954348b0a19cb01520567a76368b5" }
+subdir = 'inline-r'
