@@ -49,7 +49,7 @@ library
                      , bytestring
                      , basement
                      , foundation
-                     , crypton >= 0.22
+                     , crypton >= 0.22 && < 1.1
                      , hashable
                      , integer-gmp
   default-language:    Haskell2010
