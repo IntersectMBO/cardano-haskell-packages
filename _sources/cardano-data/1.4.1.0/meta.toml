@@ -1,0 +1,3 @@
+timestamp = 2026-12-19T15:49:40Z
+github = { repo = "IntersectMBO/cardano-ledger", rev = "3fba378154ad704ad9988594c4bc4427b65a6d5b" }
+subdir = 'libs/cardano-data'
