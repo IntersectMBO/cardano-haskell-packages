@@ -11,6 +11,12 @@ compiler-nix-name: package-name: package-version:
 let
   inherit (pkgs.haskell-nix) haskellLib;
   package-id = "${package-name}-${package-version}";
+  chapUrl = "https://chap.intersectmbo.org/";
+  # With index-only, cold-cache builds bootstrap by fetching tarballs over HTTPS.
+  # Full repositories, including local _repo overrides, supply their own tarballs.
+  chapRepo = if builtins.pathExists "${CHaP}/package"
+    then "file:${CHaP}"
+    else chapUrl;
 
   # Global config needed to build CHaP packages should go here. Obviously
   # this should be kept to an absolute minimum, since that means config
@@ -27,13 +33,15 @@ let
       name = package-id;
       src = ./empty;
 
+      inputMap.${chapUrl} = CHaP;
+
       # Note that we do not set tests or benchmarks to True, so we won't
       # build them by default. This is the same as what happens on Hackage,
       # for example, and they can't be depended on by downstream packages
       # anyway.
       cabalProject = ''
         repository cardano-haskell-packages
-          url: file:${CHaP}
+          url: ${chapRepo}
           secure: True
 
         extra-packages: ${package-id}
