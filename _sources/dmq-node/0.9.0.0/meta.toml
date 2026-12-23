@@ -1,3 +1,7 @@
 timestamp = 2026-12-20T08:04:13Z
 github = { repo = "IntersectMBO/dmq-node", rev = "a29b0adc606dbd3b75339f3ce5a5b2f8da4f49ab" }
 subdir = 'dmq-node'
+
+[[revisions]]
+number = 1
+timestamp = 2026-12-23T15:13:10Z
