@@ -47,6 +47,9 @@ let
         extra-packages: ${package-id}
         constraints: ghc source
         allow-newer: ghc:Cabal
+        -- ghc-paths 0.1.0.13 switched to build-type: Hooks, which haskell.nix
+        -- builds as a plain Setup.hs that sees both GHC's Cabal and Cabal 3.16.
+        constraints: any.ghc-paths < 0.1.0.13
       '';
       configureArgs = "--allow-boot-library-installs";
 
