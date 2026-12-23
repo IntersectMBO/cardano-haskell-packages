@@ -1,0 +1,3 @@
+timestamp = 2026-12-23T13:22:11Z
+github = { repo = "IntersectMBO/cardano-ledger", rev = "89d02d31f78cb8116866d10683f08e78c8d40e59" }
+subdir = 'eras/mary/impl'
