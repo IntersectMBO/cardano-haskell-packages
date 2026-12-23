@@ -237,11 +237,11 @@
     "hackage-nix": {
       "flake": false,
       "locked": {
-        "lastModified": 1794254706,
-        "narHash": "sha256-Ku9PLr8yGqSqMUk3jKSUHky08SHIHI2hiLfnvnEmxlU=",
+        "lastModified": 1798017031,
+        "narHash": "sha256-bax/ADFV47IGdAeuRcu/LD+Qc/AFpKymRKe6L56Vxlc=",
         "owner": "input-output-hk",
         "repo": "hackage.nix",
-        "rev": "b55cd0faa697849b58d1284635bd3cd053713d65",
+        "rev": "f062a38764bf3b883577a439ee5eef07b3803bd6",
         "type": "github"
       },
       "original": {
