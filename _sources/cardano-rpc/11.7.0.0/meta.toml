@@ -1,0 +1,3 @@
+timestamp = 2026-12-23T20:38:03Z
+github = { repo = "IntersectMBO/cardano-api", rev = "16a6de6219d9a1d109b6142883203baa94e8ab69" }
+subdir = 'cardano-rpc'
